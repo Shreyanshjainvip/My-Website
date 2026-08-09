@@ -1,14 +1,6 @@
-/* =========================================
-   MYSTERIOUS--! PORTFOLIO
-   Small JS layer
-   ========================================= */
-
 document.addEventListener("DOMContentLoaded", () => {
 
 
-    /* =====================================
-       CURRENT YEAR
-       ===================================== */
 
     const year = document.querySelector("#current-year");
 
@@ -16,10 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
         year.textContent = new Date().getFullYear();
     }
 
-
-    /* =====================================
-       SCROLL REVEAL
-       ===================================== */
 
     const revealItems = document.querySelectorAll(
         ".section, " +
@@ -63,11 +51,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-
-    /* =====================================
-       BACK TO TOP
-       ===================================== */
-
     const backButton =
         document.querySelector("#back-to-top");
 
@@ -100,10 +83,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-
-    /* =====================================
-       NAV LINK FEEDBACK
-       ===================================== */
 
     const navLinks =
         document.querySelectorAll(".nav-links a");
