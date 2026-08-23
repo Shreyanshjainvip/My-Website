@@ -84,7 +84,7 @@ body::before {
             rgba(5, 6, 10, 0.64),
             rgba(5, 6, 10, 0.88)
         ),
-        url("Assets/background.png");
+        url("background.png");
 
     background-size: cover;
     background-position: center;
